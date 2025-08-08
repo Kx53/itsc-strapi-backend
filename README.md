@@ -5,7 +5,7 @@ A headless CMS built with Strapi 5 for the ITSC project, featuring articles, aut
 ## 🗄️ Database
 
 This project uses **MariaDB** as the database. Make sure you have MariaDB installed and running before starting the application.
-
+## ไฟล์ data ชื่อ `seed-data.tar.gz`
 ## 📦 Installation
 
 This project uses **pnpm** as the package manager.
