@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_post_related_documents",
+  "info": {
+    "displayName": "related-document",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": false
+    },
+    "description": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "text"
+    },
+    "files": {
+      "type": "component",
+      "component": "files.files-blocks",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

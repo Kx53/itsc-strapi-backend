@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_post_breadcrumb_links",
+  "info": {
+    "displayName": "breadcrumb-link",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

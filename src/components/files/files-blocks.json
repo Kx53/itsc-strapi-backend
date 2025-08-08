@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_files_files_blocks",
+  "info": {
+    "displayName": "FilesBlocks",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files"
+      ]
+    }
+  },
+  "config": {}
+}
